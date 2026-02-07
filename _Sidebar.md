@@ -20,9 +20,9 @@
 
 <h2>Engineering</h2>
 <ul>
-<li><a href="">:bar_chart:  기획</a></li>
-<li><a href="">:bookmark_tabs:  QA</a></li>
-<li><a href="">:people_hugging:  협업 방식</a></li>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-06-GuDog/wiki/Engineering">:bar_chart:  기획</a></li>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-06-GuDog/wiki/Engineering">:bookmark_tabs:  QA</a></li>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-06-GuDog/wiki/Engineering">:people_hugging:  협업 방식</a></li>
 </ul>
 
 <h2>Team</h2>
