@@ -10,8 +10,11 @@
 <h2>Features</h2>
 <ul>
 <li><a href="">:gun: 트러블 슈팅</a></li>
+<li><a href="">💪 챌린지</a></li>
 <li><a href="">:hammer: 리팩토링</a></li>
 <li><a href="">:open_file_folder:  폴더 구조</a></li>
+
+
 </ul>
 
 
