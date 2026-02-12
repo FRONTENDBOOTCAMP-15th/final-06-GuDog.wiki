@@ -74,10 +74,100 @@
 </div>
 
 
+## ​🎶​ 워크플로우
+
+[워크플로우](https://www.figma.com/board/KkAmnie0PTOGCyPmy1Pax4/6%EC%A1%B0-200-OK?node-id=0-1&t=kuYrKx4Xn8Qei1mE-1)
+<img src="./public/images/workflow.png"  height="900"/>
+
+---
 
 <br/>
 
+## 📁 프로젝트 폴더 구조
 
+```
+final-06-GuDog/
+├── app/                              # Next.js App Router
+│   ├── layout.tsx                    # 루트 레이아웃
+│   ├── globals.css                   # 전역 스타일
+│   ├── Provider.tsx                  # 전역 Provider
+│   ├── error.tsx                     # 에러 페이지
+│   ├── not-found.tsx                 # 404 페이지
+│   │
+│   ├── (main)/                       # 사용자 페이지 그룹
+│   │   ├── layout.tsx                # 메인 레이아웃 (Header/Footer)
+│   │   ├── page.tsx                  # 홈 페이지
+│   │   ├── _components/              # 홈 전용 컴포넌트 (HeroSwiper, FeatureCard 등)
+│   │   ├── (auth)/                   # 인증
+│   │   │   ├── login/                #   로그인
+│   │   │   └── signup/               #   회원가입
+│   │   ├── products/                 # 상품
+│   │   │   ├── page.tsx              #   상품 목록
+│   │   │   ├── _components/          #   Modal, ProductDetail, Skeleton
+│   │   │   └── [productId]/          #   상품 상세 / Q&A
+│   │   ├── cart/                     # 장바구니
+│   │   │   └── _components/          #   일반(Onetime) / 구독(Subscription) 장바구니
+│   │   ├── checkout/                 # 결제
+│   │   ├── mypage/                   # 마이페이지
+│   │   │   ├── _components/          #   EditProfile, Wishlist, ReviewItem, DetailSub 등
+│   │   │   ├── (layout)/             #   사이드바 있는 페이지
+│   │   │   │   ├── order/            #     주문 내역
+│   │   │   │   ├── profile/          #     프로필
+│   │   │   │   ├── subscription/     #     구독 관리
+│   │   │   │   └── wishlist/         #     찜 목록
+│   │   │   └── (no-layout)/          #   사이드바 없는 페이지
+│   │   │       ├── order/[orderid]/  #     주문 상세 / 리뷰 작성
+│   │   │       └── subscription/[subscriptionId]/ # 구독 상세·수정
+│   │   ├── reviews/                  # 리뷰
+│   │   │   └── _components/          #   ReviewCard, ReviewList, ReviewStats, ReviewFilters
+│   │   ├── survey/                   # 맞춤 추천 설문 / 결과
+│   │   └── support/faq/              # FAQ
+│   │
+│   └── (admin)/                      # 관리자 페이지 그룹
+│       ├── layout.tsx                # 관리자 레이아웃
+│       └── admin/
+│           ├── page.tsx              # 대시보드
+│           ├── _components/          # ProductForm, AnswerForm, SearchFilter, StatCard 등
+│           ├── products/             # 상품 관리 (목록 / 등록 / 수정)
+│           └── qna/                  # Q&A 관리 (목록 / 답변 작성)
+│
+├── components/                       # 공통 컴포넌트
+│   ├── common/                       # Button, Input, Badge, Checkbox, Pagination,
+│   │                                 # ProductCard, QuantityControl, StarRating, Tab 등
+│   └── layouts/                      # Header, Footer, AdminHeader, AdminSidebar
+│
+├── actions/                          # Server Actions
+│   ├── cart.ts / checkout.ts         # 장바구니 / 결제
+│   ├── product.ts / qna.ts          # 상품 / Q&A
+│   ├── user.ts / profile.tsx         # 사용자 / 프로필
+│   └── uploadfiles.ts               # 파일 업로드
+│
+├── lib/                              # API 호출 & 유틸리티
+│   ├── index.ts / config.ts         # API 공통 설정
+│   ├── product.ts / cart.ts / order.ts / user.ts  # 도메인별 API
+│   ├── post.ts / bookmark.ts / replies.ts         # 게시글 / 북마크 / 댓글
+│   ├── statistics.ts                # 통계
+│   ├── recommendProducts.ts         # 상품 추천 로직
+│   └── sweetalert.ts               # 알림 유틸
+│
+├── types/                            # TypeScript 타입 정의
+│   ├── product.ts / cart.ts / order.ts / user.ts  # 도메인별 타입
+│   ├── review.ts / post.ts / bookmark.ts          # 리뷰 / 게시글 / 북마크
+│   ├── response.ts / config.ts / codes.ts         # 공통 타입
+│   └── kakao.d.ts                   # 카카오 SDK 타입
+│
+├── zustand/                          # Zustand 상태 관리
+│   ├── useStore.ts                  # 전역 스토어
+│   └── useCartStore.ts             # 장바구니 스토어
+│
+├── hooks/                            # 커스텀 훅
+│   └── useUrlParams.ts             # URL 파라미터 훅
+│
+├── api/dbinit/                       # DB 초기화 샘플 데이터
+├── public/                           # 정적 파일 (icons/, images/)
+└── .github/                          # GitHub 설정 (이슈 템플릿, PR 템플릿, Actions)
+
+```
 <br/>
 
 
