@@ -22,6 +22,8 @@
 <h2>Team</h2>
 <ul>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-06-GuDog/wiki/Team#%E2%80%8D-%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C">:technologist:  팀원 소개</a></li>
+<li><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-06-GuDog/wiki/Team#-%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D">:thinking:  스크럼 및 회의록 </a></li>
+</ul>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-06-GuDog/wiki/Team#-%EC%8A%A4%ED%81%AC%EB%9F%BC%ED%9A%8C%EC%9D%98%EB%A1%9D">:thinking:  회고</a></li>
 </ul>
 
