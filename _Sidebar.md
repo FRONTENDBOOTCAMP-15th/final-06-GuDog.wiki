@@ -11,7 +11,6 @@
 <ul>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-06-GuDog/wiki/Features#-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85">:gun: 트러블 슈팅</a></li>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-06-GuDog/wiki/Features#-%EC%B1%8C%EB%A6%B0%EC%A7%80">💪 챌린지</a></li>
-<li><a href="">:hammer: 리팩토링</a></li>
 <li><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-06-GuDog/wiki/Features#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0">:open_file_folder:  폴더 구조</a></li>
 
 
